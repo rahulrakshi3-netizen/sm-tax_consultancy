@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SM Tax Consultancy – Professional Audit & Tax Consulting Services in Bangalore. GST, Income Tax, Business Registration and more." />
+  <title>SM Tax Consultancy | Professional Audit & Tax Services</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>💼</text></svg>" />
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════
+     LOADER SCREEN
+════════════════════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-logo">SM Tax Consultancy</div>
+  <div class="loader-sub">Audit &amp; Tax Services · Bangalore</div>
+  <div class="loader-line-wrap">
+    <div class="loader-line"></div>
+  </div>
+</div>
+
+<!-- Scroll Progress Bar -->
+<div id="scroll-progress"></div>
+
+<!-- ════════════════════════════════════════════════
+     NAVBAR
+════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo">
+    <span class="logo-main">SM Tax Consultancy</span>
+    <span class="logo-sub">Audit &amp; Tax Services</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#" data-modal="open" class="nav-cta">Book Consultation</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ════════════════════════════════════════════════
+     HERO
+════════════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+
+  <div class="hero-inner">
+    <!-- Left: headline + CTA -->
+    <div class="hero-left">
+      <div class="hero-badge">✦ Trusted Since 2018 · Bangalore</div>
+      <h1 class="hero-title">
+        Professional<br/>
+        <em class="accent">Audit &amp; Tax</em><br/>
+        Consulting Services
+      </h1>
+      <p class="hero-subtitle">
+        Expert financial guidance for individuals, freelancers, startups
+        and businesses. Accurate filings, zero penalties.
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn-primary" data-modal="open">Book Free Consultation</a>
+        <a href="#services" class="btn-secondary">Explore Services ↓</a>
+      </div>
+      <div class="hero-quick-stats">
+        <div class="hqs">
+          <span class="n" data-counter="500" data-suffix="+">500+</span>
+          <span class="l">Clients Served</span>
+        </div>
+        <div class="hqs">
+          <span class="n" data-counter="6" data-suffix="+">6+</span>
+          <span class="l">Years Experience</span>
+        </div>
+        <div class="hqs">
+          <span class="n" data-counter="99" data-suffix="%">99%</span>
+          <span class="l">Compliance Rate</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: interactive service selector -->
+    <div class="hero-service-panel">
+      <p class="hsp-header">Explore our services</p>
+      <div class="hsp-grid">
+
+        <div class="hsp-item" data-key="gst">
+          <span class="hsp-icon">📋</span>
+          <div class="hsp-text">
+            <span class="hsp-name">GST Filings</span>
+            <span class="hsp-desc">Registration &amp; monthly returns</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="itr">
+          <span class="hsp-icon">💰</span>
+          <div class="hsp-text">
+            <span class="hsp-name">Income Tax</span>
+            <span class="hsp-desc">ITR &amp; TDS refunds</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="bizreg">
+          <span class="hsp-icon">🏢</span>
+          <div class="hsp-text">
+            <span class="hsp-name">Firm Registration</span>
+            <span class="hsp-desc">Partnership &amp; MSME</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="dsc">
+          <span class="hsp-icon">🔏</span>
+          <div class="hsp-text">
+            <span class="hsp-name">DSC &amp; PAN</span>
+            <span class="hsp-desc">Digital signatures &amp; PAN/TAN</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="loan">
+          <span class="hsp-icon">📊</span>
+          <div class="hsp-text">
+            <span class="hsp-name">Loan Reports</span>
+            <span class="hsp-desc">Project reports for banks</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="iec">
+          <span class="hsp-icon">🌐</span>
+          <div class="hsp-text">
+            <span class="hsp-name">IEC &amp; Labour</span>
+            <span class="hsp-desc">Import/export &amp; registration</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="pt">
+          <span class="hsp-icon">👔</span>
+          <div class="hsp-text">
+            <span class="hsp-name">PT &amp; EPF</span>
+            <span class="hsp-desc">Professional tax &amp; provident fund</span>
+          </div>
+        </div>
+
+        <div class="hsp-item" data-key="insurance">
+          <span class="hsp-icon">🛡️</span>
+          <div class="hsp-text">
+            <span class="hsp-name">Insurance</span>
+            <span class="hsp-desc">Life, health &amp; business cover</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dynamic detail panel -->
+      <div class="hsp-detail" id="hsp-detail">
+        <div class="hsp-detail-title"></div>
+        <div class="hsp-detail-body"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     ABOUT
+════════════════════════════════════════════════ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Left: Profile card -->
+      <div class="about-profile reveal-l">
+        <div class="about-initials-circle">SP</div>
+        <h3>Sushma P</h3>
+        <span class="title-tag">Senior Tax &amp; Audit Consultant · Bangalore</span>
+        <p>
+          A seasoned financial professional with over 6 years of dedicated experience
+          helping individuals, freelancers, and businesses across Karnataka stay fully
+          compliant while maximising their financial efficiency.
+        </p>
+        <p>
+          Her approach combines deep regulatory knowledge with personalised attention —
+          every client gets direct access, clear communication, and zero guesswork.
+        </p>
+        <div class="about-profile-stats">
+          <div class="aps-item">
+            <div class="aps-num" data-counter="500" data-suffix="+">500+</div>
+            <div class="aps-lbl">Clients Served</div>
+          </div>
+          <div class="aps-item">
+            <div class="aps-num" data-counter="6" data-suffix="+">6+</div>
+            <div class="aps-lbl">Years Experience</div>
+          </div>
+          <div class="aps-item">
+            <div class="aps-num" data-counter="99" data-suffix="%">99%</div>
+            <div class="aps-lbl">Compliance Rate</div>
+          </div>
+          <div class="aps-item">
+            <div class="aps-num" data-counter="11" data-suffix="+">11+</div>
+            <div class="aps-lbl">Services Offered</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: strengths + feature blocks -->
+      <div class="about-right">
+
+        <div class="about-intro reveal">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Why Clients Trust SM Tax Consultancy</h2>
+          <p class="section-subtitle">
+            We don't just file returns — we build long-term financial confidence for our clients.
+            Here's what sets us apart:
+          </p>
+        </div>
+
+        <div class="about-strengths reveal" style="transition-delay:0.1s">
+          <div class="strength-item">
+            <span class="str-icon">🎯</span>
+            <div class="str-info">
+              <h5>Regulatory Expertise</h5>
+              <p>Up-to-date with every GST, IT, and corporate law amendment so you never face surprises.</p>
+            </div>
+          </div>
+          <div class="strength-item">
+            <span class="str-icon">🤝</span>
+            <div class="str-info">
+              <h5>Personalised Service</h5>
+              <p>No generic advice — every recommendation is tailored to your specific situation.</p>
+            </div>
+          </div>
+          <div class="strength-item">
+            <span class="str-icon">⚡</span>
+            <div class="str-info">
+              <h5>Deadline Guarantee</h5>
+              <p>We've never missed a filing deadline. Your compliance is our commitment.</p>
+            </div>
+          </div>
+          <div class="strength-item">
+            <span class="str-icon">🔒</span>
+            <div class="str-info">
+              <h5>Full Confidentiality</h5>
+              <p>Your financial data is handled with the highest standards of privacy and security.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feature blocks -->
+        <div class="about-features reveal" style="transition-delay:0.2s">
+          <div class="af-block">
+            <div class="af-icon">✅</div>
+            <div class="af-title">Accurate Filing</div>
+            <div class="af-sub">Zero errors, zero penalties</div>
+          </div>
+          <div class="af-block">
+            <div class="af-icon">⚡</div>
+            <div class="af-title">Fast Processing</div>
+            <div class="af-sub">Quick turnaround guaranteed</div>
+          </div>
+          <div class="af-block">
+            <div class="af-icon">💬</div>
+            <div class="af-title">Client Support</div>
+            <div class="af-sub">WhatsApp &amp; phone access</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════════ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-title">Comprehensive Tax &amp; Compliance Services</h2>
+      <p class="section-subtitle">
+        A full suite of financial and legal services for individuals, freelancers,
+        and businesses of every size.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="svc-icon">📋</div>
+        <h3>GST Registration &amp; Filings</h3>
+        <p>End-to-end GST support — registration, monthly/quarterly GSTR filings, annual returns, reconciliation, and advisory to keep you penalty-free.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.05s">
+        <div class="svc-icon">💰</div>
+        <h3>Income Tax Filings &amp; TDS Refund</h3>
+        <p>Accurate ITR filing for individuals and businesses. TDS computation, Form 26AS review, refund tracking, and tax-saving strategies.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.10s">
+        <div class="svc-icon">🏢</div>
+        <h3>PT Registration &amp; Filings</h3>
+        <p>Professional Tax registration and monthly/annual filings for employers across Karnataka — fast, accurate, and hassle-free.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.15s">
+        <div class="svc-icon">🤝</div>
+        <h3>Partnership Firm Registration</h3>
+        <p>Complete registration of partnership firms including documentation, deed drafting, and all regulatory filings.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.20s">
+        <div class="svc-icon">👷</div>
+        <h3>Labour &amp; Udyam Registration</h3>
+        <p>Labour law compliance, Udyam (MSME) registration, and EPF/ESIC setup for small businesses and entrepreneurs.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.25s">
+        <div class="svc-icon">🔏</div>
+        <h3>DSC, PAN &amp; TAN Services</h3>
+        <p>Digital Signature Certificates, PAN card applications, TAN registration — quick processing, minimal hassle.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.30s">
+        <div class="svc-icon">💼</div>
+        <h3>EPF Withdrawal Assistance</h3>
+        <p>End-to-end guidance for EPF withdrawal and transfer claims — documentation, portal submission, and follow-up.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.35s">
+        <div class="svc-icon">🌐</div>
+        <h3>IEC Code Registration</h3>
+        <p>Import Export Code registration for businesses looking to expand globally — fast and fully compliant.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.40s">
+        <div class="svc-icon">📊</div>
+        <h3>Loan Project Reports</h3>
+        <p>Professionally prepared project reports for MSME loans and business loans — complete with financial projections.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.45s">
+        <div class="svc-icon">📝</div>
+        <h3>Partnership Deed Preparation</h3>
+        <p>Legally sound partnership deed drafting covering profit sharing, liabilities, clauses, and dissolution terms.</p>
+      </div>
+
+      <div class="service-card reveal" style="transition-delay:.50s">
+        <div class="svc-icon">🛡️</div>
+        <h3>Insurance Advisory</h3>
+        <p>Personalised insurance planning — life, health, and business — aligned with your financial goals and risk profile.</p>
+      </div>
+
+      <!-- CTA card -->
+      <div class="service-card reveal" style="transition-delay:.55s;background:linear-gradient(135deg,#0B1F3A,#1E3A8A);border:none;cursor:pointer;">
+        <div class="svc-icon" style="background:rgba(245,158,11,0.15);">✨</div>
+        <h3 style="color:#fff;">Custom Requirement?</h3>
+        <p style="color:rgba(255,255,255,0.60);">Have a unique need? We offer customised consulting for all your financial and legal requirements.</p>
+        <br/>
+        <a href="#contact" style="color:var(--gold);font-weight:700;font-size:0.85rem;display:inline-flex;align-items:center;gap:0.3rem;">Contact Us →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     WHY CHOOSE US
+════════════════════════════════════════════════ -->
+<section class="why-us" id="why-us">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-tag">Our Track Record</span>
+      <h2 class="section-title">Numbers That Speak for Themselves</h2>
+      <p class="section-subtitle">Years of trust, hundreds of satisfied clients, and an unwavering commitment to compliance.</p>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card reveal">
+        <div class="stat-num" data-counter="500" data-suffix="+">500+</div>
+        <div class="stat-label">Clients Served</div>
+      </div>
+      <div class="stat-card reveal" style="transition-delay:.1s">
+        <div class="stat-num" data-counter="6" data-suffix="+">6+</div>
+        <div class="stat-label">Years of Experience</div>
+      </div>
+      <div class="stat-card reveal" style="transition-delay:.2s">
+        <div class="stat-num" data-counter="99" data-suffix="%">99%</div>
+        <div class="stat-label">Compliance Rate</div>
+      </div>
+    </div>
+
+    <div class="reasons-grid">
+      <div class="reason-card reveal">
+        <div class="reason-icon">⚡</div>
+        <h4>Quick Turnaround</h4>
+        <p>We meet every deadline. No last-minute panics, no missed filings, ever.</p>
+      </div>
+      <div class="reason-card reveal" style="transition-delay:.1s">
+        <div class="reason-icon">🔒</div>
+        <h4>100% Confidential</h4>
+        <p>Your financial data is handled with complete privacy and the strictest security.</p>
+      </div>
+      <div class="reason-card reveal" style="transition-delay:.2s">
+        <div class="reason-icon">💬</div>
+        <h4>Always Accessible</h4>
+        <p>Direct WhatsApp and phone support — we're available when you need answers.</p>
+      </div>
+      <div class="reason-card reveal" style="transition-delay:.3s">
+        <div class="reason-icon">📈</div>
+        <h4>Maximise Savings</h4>
+        <p>We identify every legitimate deduction to minimise your tax liability legally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════════ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left: info -->
+      <div class="contact-info reveal-l">
+        <span class="section-tag">Get in Touch</span>
+        <h3>Let's Talk About Your Finances</h3>
+        <p>
+          Have a question or ready to get started? Reach out via the form, call us, or
+          message on WhatsApp. We typically respond within 2 hours.
+        </p>
+
+        <div class="contact-item">
+          <div class="ci-icon">📧</div>
+          <span class="ci-text"><a href="mailto:sushmap1648@gmail.com">sushmap1648@gmail.com</a></span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📞</div>
+          <span class="ci-text"><a href="tel:+918147879050">+91 81478 79050</a></span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">📍</div>
+          <span class="ci-text">Bangalore, Karnataka, India</span>
+        </div>
+        <div class="contact-item">
+          <div class="ci-icon">🕘</div>
+          <span class="ci-text">Mon – Sat: 9:00 AM – 7:00 PM</span>
+        </div>
+
+        <div style="margin-top:1.5rem;">
+          <a href="https://wa.me/918147879050?text=Hello%20Sushma%2C%20I%20need%20tax%20consulting%20assistance."
+             target="_blank" rel="noopener"
+             class="btn-primary"
+             style="background:linear-gradient(135deg,#25D366,#1aab52);box-shadow:0 6px 22px rgba(37,211,102,0.32);">
+            💬 &nbsp; Message on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <div class="reveal-r">
+        <div class="contact-form-wrap">
+          <form id="contact-form" novalidate>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cf-name">Full Name *</label>
+                <input type="text" id="cf-name" name="name" placeholder="Your full name" required />
+                <span class="err-msg">This field is required.</span>
+              </div>
+              <div class="form-group">
+                <label for="cf-email">Email Address *</label>
+                <input type="email" id="cf-email" name="email" placeholder="your@email.com" required />
+                <span class="err-msg">Enter a valid email.</span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cf-phone">Phone Number *</label>
+                <input type="tel" id="cf-phone" name="phone" placeholder="+91 9876543210" required />
+                <span class="err-msg">Enter a valid phone number.</span>
+              </div>
+              <div class="form-group">
+                <label for="cf-service">Service Required *</label>
+                <select id="cf-service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option>GST Registration &amp; Filings</option>
+                  <option>Income Tax Filing &amp; TDS Refund</option>
+                  <option>PT Registration &amp; Filings</option>
+                  <option>Partnership Firm Registration</option>
+                  <option>Labour &amp; Udyam Registration</option>
+                  <option>DSC, PAN &amp; TAN Services</option>
+                  <option>EPF Withdrawal</option>
+                  <option>IEC Code Registration</option>
+                  <option>Loan Project Reports</option>
+                  <option>Partnership Deed Preparation</option>
+                  <option>Insurance Advisory</option>
+                  <option>Other / General Inquiry</option>
+                </select>
+                <span class="err-msg">Please select a service.</span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cf-date">Preferred Appointment Date *</label>
+                <input type="date" id="cf-date" name="date" required
+                       min="" <!-- set dynamically or leave browser-native -->
+                />
+                <span class="err-msg">Please pick a date.</span>
+              </div>
+              <div class="form-group">
+                <label for="cf-time">Preferred Appointment Time *</label>
+                <input type="time" id="cf-time" name="time"
+                       min="09:00" max="19:00" required />
+                <span class="err-msg">Please pick a time (9 AM – 7 PM).</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cf-msg">Your Message *</label>
+              <textarea id="cf-msg" name="message" placeholder="Tell us about your requirements..." required></textarea>
+              <span class="err-msg">This field is required.</span>
+            </div>
+
+            <button type="submit" class="form-submit-btn">Send Message &amp; Book Slot →</button>
+          </form>
+
+          <div id="form-success" class="form-success">
+            <div class="s-icon">✅</div>
+            <h4>Message Sent!</h4>
+            <p>Thank you for reaching out. We'll confirm your appointment within 2 hours.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <span class="logo-main">SM Tax Consultancy</span>
+        <span class="logo-sub">Audit &amp; Tax Services</span>
+      </div>
+      <p>Professional audit and tax consulting services in Bangalore. Your compliance, simplified.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="documents.html">Documents</a></li>
+        <li><a href="calculator.html">Tax Calculator</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">GST Filings</a></li>
+        <li><a href="#services">Income Tax</a></li>
+        <li><a href="#services">Firm Registration</a></li>
+        <li><a href="#services">IEC Code</a></li>
+        <li><a href="#services">Loan Reports</a></li>
+        <li><a href="#services">Insurance</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <div class="fci">
+        <span>📧</span>
+        <a href="mailto:sushmap1648@gmail.com">sushmap1648@gmail.com</a>
+      </div>
+      <div class="fci">
+        <span>📞</span>
+        <a href="tel:+918147879050">+91 81478 79050</a>
+      </div>
+      <div class="fci">
+        <span>📍</span>
+        <span>Bangalore, Karnataka</span>
+      </div>
+      <div class="fci">
+        <span>💬</span>
+        <a href="https://wa.me/918147879050" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="footer-bottom" style="max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;">
+    <p>© 2024 <span>SM Tax Consultancy</span>. All rights reserved.</p>
+    <p>Crafted for <span>Sushma P</span> · Bangalore</p>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/918147879050" class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<!-- ════════════════════════════════════════════════
+     BOOKING MODAL
+════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">✕</button>
+    <h3>Book a Free Consultation</h3>
+    <p>Fill in your details and we'll schedule a call at your convenience.</p>
+    <form id="modal-form" novalidate>
+      <div class="form-group">
+        <label>Full Name *</label>
+        <input type="text" placeholder="Your full name" required />
+        <span class="err-msg">This field is required.</span>
+      </div>
+      <div class="form-group">
+        <label>Phone / WhatsApp *</label>
+        <input type="tel" placeholder="+91 9876543210" required />
+        <span class="err-msg">Enter a valid phone number.</span>
+      </div>
+      <div class="form-group">
+        <label>Service Needed *</label>
+        <select required>
+          <option value="">Select a service</option>
+          <option>GST Registration &amp; Filings</option>
+          <option>Income Tax Filing &amp; TDS Refund</option>
+          <option>Partnership Firm Registration</option>
+          <option>Loan Project Reports</option>
+          <option>Other / General Inquiry</option>
+        </select>
+        <span class="err-msg">Please select a service.</span>
+      </div>
+      <button type="submit" class="form-submit-btn" style="margin-top:0.5rem;">Confirm Booking →</button>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+  // Set min date on appointment date picker to today
+  (function() {
+    const d = document.getElementById('cf-date');
+    if (d) { const t = new Date(); d.min = t.toISOString().split('T')[0]; }
+  })();
+</script>
+</body>
+</html>
